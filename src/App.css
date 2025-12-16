@@ -1,38 +1,99 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* General container */
+.app-container {
   min-height: 100vh;
+  background-color: #f9fafb;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 16px;
+}
+
+/* Card layout */
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 650px;
+  width: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Title */
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #2563eb;
+}
+
+/* Inputs & Textarea */
+.input,
+.textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Button */
+.button {
+  width: 100%;
+  background-color: #2563eb;
   color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
 }
 
-.App-link {
-  color: #61dafb;
+.button:hover {
+  background-color: #1d4ed8;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Intro text */
+.intro-text {
+  font-size: 1.1rem;
+  color: #374151;
+}
+
+/* Question */
+.question {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #111827;
+}
+
+/* Results section */
+.results-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #059669;
+}
+
+.results-box {
+  background-color: #f3f4f6;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+pre {
+  background: white;
+  border-radius: 6px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  overflow-x: auto;
 }
